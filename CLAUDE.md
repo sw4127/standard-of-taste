@@ -1,5 +1,119 @@
 # CLAUDE.md — Project Context for Claude Code
 
+## Rebuild mode (owner-approved 2026-10-27; status: IN FORCE) — READ FIRST
+Inserted at the top, not overwritten. Nothing below is amended away. The plan of record for the rebuild is
+`docs/rebuild-2026-10/taste-gym-rebuild-handover-v2.md` (the handover). **While the status in this
+heading reads IN FORCE, this section governs all rebuild work and wins wherever it conflicts with
+anything below.** Changing the heading's status to ENDED restores the rules below everywhere at once.
+
+**Why.** The insights behind this project never reached the product, and the product's rules grew out
+of one feature's build rather than a decided plan. Three earlier fixes (2026-08-26, 2026-09-16,
+2026-09-23) each changed the root document, kept everything already built, and did not hold
+(handover §4). The rebuild follows the method of Bob's CBS Product Management class: research, a
+technology menu, divergence and prioritization, an Agile Plan, a Socratic stress test, a feasibility
+review, a Now-only PRD, a prototype, validation.
+
+**Goal of the rebuild** (owner ruling D-1, 2026-10-27). A high-fidelity prototype that a person can try on their own taste within minutes. Its required test is Bob's own verdict that it is fun or useful enough that he would choose to use it, the bar the Fitbod prototype met. Showing it to a handful of people he reaches directly is welcome but not counted on. It is never promoted. Bob's verdict is judged against a test he writes at the
+start of Stage 3, before any idea is scored. It decides whether the prototype is good enough; it is not
+evidence that the insights hold for anyone else.
+
+**What is paused while this section is IN FORCE:**
+- The rule that every proposal cites a memo decision (D1–D6, N1–N3), and the rule that every
+  proposal cites a BP statement. Rebuild proposals cite IDs from `docs/rebuild-2026-10/trace-matrix.md`
+  (insight, JTBD, feature, task). A proposal that traces to no insight says so and is not built.
+- The standing task loop's north-star sentence ("a measured, honest number about your taste"). The
+  rebuild's north star is the one Stage 3 sets; until then, Bob's words: "we have to make
+  something good that someone would actually try… so that we could actually get users to prove if my
+  judgment was correct".
+- `docs/roadmap-parking-lot.md` and the `docs/kpis.md` standing rule. New ideas go on
+  `docs/rebuild-2026-10/intake.md` and re-enter at Stage 3 with an insight ID.
+- The Design quality bar, for the rebuilt app. Its replacement is the design requirements in the
+  rebuild PRD (Stage 7).
+- Every ruling Bob has not ratified in the handover's §5. An unratified ruling binds the live site
+  and its code, not the rebuild.
+
+**What stays in force:**
+- Every ruling Bob ratified in the handover's §5, listed here as Principle-level rules:
+  - R-19 (relaxed 2026-10-27): a model may phrase what a visitor reads, never decide a fact or a
+    number; every model sentence passes the register and carve-out checks before display, with a
+    template fallback; every line cites its plays; nothing built on a model before Stage 6 proves
+    the checks; API costs approved by Bob first.
+  - R-4, replacing R-17 (2026-10-27): no screen states a person's personality, mood or a feeling as
+    fact; any screen may name a pattern with its plays and offer readings as questions, plus
+    "neither". Named-route suspensions of D1 do not apply to the rebuilt app.
+  - R-5 (relaxed 2026-10-27): a line may touch trauma, abuse or mental health only if the reader
+    opted in; only as a question about a pattern with its plays, never a verdict, diagnosis or
+    clinical label; fixed templates only, never model wording; the screen says listening cannot
+    detect these things; every line offers "Neither", "Don't show these again" and a pointer to
+    support; every template tested against planted specimens in Stage 6 before it ships.
+  - R-18 (replaced 2026-10-27): a screen may ask the person about themselves and use the answer,
+    but never calls it a measurement and never scores it; it stays labelled as their own words.
+  - R-25 (replaced 2026-10-27): never points, XP, streaks or leaderboards; anything that shows
+    progress shows a real change in the person's own record, with receipts.
+  - R-32 (2026-10-27): the single source text for the rebuild is the Stage 1 insight sheet plus
+    the goal above; every statement of an insight or the goal quotes it by ID.
+  - Kept unchanged 2026-10-27, as Principle-level rules (handover §5a): R-1 (no claim the data
+    cannot support), R-2 (simulated things labelled where shown), R-3 (code decides facts and
+    numbers), R-6 (no claim the product improves what someone makes), R-7 (N2: no sunk-cost or
+    show-off justification), R-8 (noise floor), R-9 (no combined taste score, tiers or critic-
+    agreement score), R-10 (a new test states its sitting length with the arithmetic), R-11 (share
+    links carry raw answers), R-12 (no friends-sized sample presented as statistics), R-14 (no real
+    artist, track or brand on mock or demo screens; a person's own plays are not a mock).
+  - R-13 (narrowed 2026-10-27): never play or store copyrighted audio, never buy or scrape a music
+    database; a person's own listening history, from a source they control and whose terms Stage 2
+    checked, may be read and shown back to them, names included, kept in the browser unless a
+    feature truly needs a server.
+  - Also ruled 2026-10-27 (handover §5b): R-22, no built-in audio generation unless Stage 2 finds an
+    official, legal API and a chosen feature needs it, labelled as generated, costs approved first;
+    R-23, the product never pitches how it was built during use, and Stage 7 places Bob's
+    AI-building story; R-24, no paid tier; R-26, device-local by default, the lightest sign-in and
+    store only if a Now story needs data across devices, costs approved first; R-27, the 7-day
+    retest wait applies only to a hearing test that survives Stage 3.
+- Safety & cost guardrails, secrets in `.env`, push cadence, the keep-intact rule, the session-close
+  rule, and RT-Z11 (a): explain every tradeoff in plain words and say what Bob would see.
+- The per-slice loop (red-team, confession, commit trailers) runs in Stage 8, with the rebuild's
+  north star in place of the old one. The rebuilt app is English only; Bob still gets a short
+  Chinese version under every summary or question in chat. The name stays "Standard of Taste" until
+  Stage 7, and the old deployment's address does not change.
+- No product code before Stage 8. Stage 3's sketches and Stage 6's tests are throwaway code outside `src/`.
+
+**Engineering decides, with stated exceptions** (owner grant, 2026-10-27). Bob: later
+recommendations proceed on engineering's own judgment, because he is also job hunting and wants a
+Fitbod-level consumer app as soon as it can honestly be done. Each such decision is recorded in the
+handover with its reason. Work still stops for: facts only Bob knows; Bob's verdict test, his
+verdicts on the Stage 3 sketches and on the prototype, and the Socratic sessions, because his
+judgment is the test; and one-way doors (publishing private material, spending money, deleting or
+replacing the live site).
+
+**Ruling levels.** Principle (ratified by Bob; permanent) · Plan (Stages 3–5; must cite an insight or
+story ID; lasts until the plan changes) · Build (Stage 8; must cite a task ID; ends when the task
+closes). A build-level ruling never changes the plan. To change the plan, edit the Agile Plan's
+change log (before → after → why) and, if the Now scope changed, re-run a short Socratic check.
+
+**Clean room.** The rebuilt product is a separate app (its folder or repo is named at Stage 7) with its
+own tests, created from task IDs. The live site and its code are frozen: change them only by a task
+Bob names. The existing tests and hooks enforce the old rulings on the old code and are not edited or
+deleted during the rebuild. Reuse means copying or importing a named asset from handover §7, tied to
+a task ID. The rebuilt app deploys separately; the live site changes only when Bob decides to switch.
+
+**Subtraction.** The rebuild PRD gives every existing route and feature a fate: kept (a named Now
+story needs it), archived, or deleted. Nothing old sits beside the new product by default.
+
+**Research stays private.** `docs/rebuild-2026-10/` is never committed while this repository is public
+and Bob has not ruled otherwise; it is on the pre-commit refused list. Published text states an
+insight, never an interviewee's words, unless the interviewee agreed.
+
+**Drift check.** Every build step ends with a build-log row (story · what was specified · what was
+built · why it differed), an updated trace matrix, and the four numbers: spec gap rate, cause split,
+traceability, insight coverage. If traceability falls below 100% or coverage drops, stop and fix it
+before the next step. The trace matrix and build log are kept by hand; no test checks wording unless
+a task asks for one.
+
+**How it ends.** When Bob says the rebuild is finished or abandoned, this heading's status changes to
+ENDED, and a dated stamp below it says which rebuild rules, if any, are carried into the rules below
+(by a separate append).
+
+
 ## Pivot of record (2026-07-11) — READ FIRST
 **`restructuring_decision_memo_2026-07-11.md` is the authoritative product strategy.** Approved by the PM/owner in session zero (2026-07-11). It SUPERSEDES the sections now parked under "Legacy (superseded — kept for history)" at the bottom of this file, plus the spec sections stamped `SUPERSEDED` in `vibe_check_mvp_spec.md`. The $3.99 viral-funnel model is concluded dead (memo §0, C1) — do not propose reviving, preserving, or incrementally fixing it.
 

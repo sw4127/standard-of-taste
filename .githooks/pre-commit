@@ -48,6 +48,11 @@ docs/activation-2026-09-22-track-V-consistency.md
 # is named here, because naming one in a public repository would describe it (2026-09-30).
 PRIVATE_DIR="Claude outputs/"
 
+# THE REBUILD'S WORKING FOLDER, refused whole (owner decision D-3, 2026-10-27): it holds
+# interview transcripts and quotes from people who never agreed to be published, and this
+# repository is public. Rebuild mode in CLAUDE.md records the ruling.
+REBUILD_DIR="docs/rebuild-2026-10/"
+
 # PATHS MAY CONTAIN SPACES ("Claude outputs/..."), so both lists are split on
 # newlines only. With the default IFS both lists split such a path into words,
 # and the word "Claude" matched itself: every file under "Claude outputs/" was
@@ -67,6 +72,8 @@ offenders=""
 for file in $staged; do
   case "$file" in
     "$PRIVATE_DIR"*) offenders="$offenders  $file
+" ;;
+    "$REBUILD_DIR"*) offenders="$offenders  $file
 " ;;
   esac
 done
@@ -89,6 +96,7 @@ if [ -n "$offenders" ]; then
   echo "  cannot be undone once pushed. blueprint-phase-2/3 and the redirection"
   echo "  blueprint are RT-M:c / RT-X:c; Q3 — whether to bind them — is still the"
   echo "  owner's open decision. Nothing in the private folder is ever tracked."
+  echo "  Nothing in docs/rebuild-2026-10/ is tracked either (D-3, 2026-10-27)."
   echo "  The rest have never been ruled on at all."
   echo ""
   echo "  If the owner HAS ruled one of them in, delete its line from the list in"
