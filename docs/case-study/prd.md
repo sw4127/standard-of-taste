@@ -12,11 +12,11 @@ The core user is a daily streaming listener whose taste has changed and whose ap
 
 ## 3. Goal and how it is measured
 
-The goal is a high-fidelity prototype that a person can try on his own listening within minutes, and that I would choose to use. It is judged by a verdict test I wrote before any idea was scored. The first gate is the reader's reaction in his own words within a minute. Check A asks whether the product shows him something about his taste he sensed but could not have said (or believed the opposite of), with the plays behind it, and whether it matters to him. A sentence returned with nothing added, a fact he has no feeling about, or anything he cannot check counts as a failure. This test is one reader at a time and unblinded, so it decides whether the prototype is good enough; it is no evidence that the insights hold for anyone else.
+The goal is a high-fidelity prototype that a person can try on his own listening within minutes, and that I would choose to use. It is judged by a verdict test I wrote before any idea was scored. The first gate is the reader's reaction in his own words within a minute. Check A asks whether the product shows him something about his taste he sensed but could not have said (or believed the opposite of), with the plays behind it, and whether it matters to him. A sentence returned with nothing added, a fact he has no feeling about, or anything he cannot check counts as a failure. The prompt for AI music has a check of its own, check B: I paste its words into my own generator, the result is closer than my own prompt, and I keep the track. This test is one reader at a time and unblinded, so it decides whether the prototype is good enough; it is no evidence that the insights hold for anyone else.
 
 ## 4. Scope
 
-Now covers three epics: taste cards, the music friend, and the internal checks they rest on. The listening passport (keeping the guesses a person accepted, cut into stages of listening) is Next. The friend on the page itself, which would cost a model call per chat, is Later and waits on a business-model decision.
+Now covers three epics: taste cards, the music friend (ending in a prompt for AI music), and the internal checks they rest on. The listening passport (keeping the guesses a person accepted, cut into stages of listening) is Next. The friend on the page itself, which would cost a model call per chat, is Later and waits on a business-model decision.
 
 ## 5. Requirements
 
@@ -28,7 +28,11 @@ The page reads a Spotify Extended Streaming History export in the browser and se
 
 Each card carries a "talk about this card" button that copies one block (a brief and the card's facts and answers) into the user's own Claude chat, so the product pays no model cost. The friend's first message hands back what the user did on the card, opens on the card's claim, and makes one guess one layer deeper: the part of the song that might be doing the card's pattern. It talks about music as a musician would (vocal technique, arrangement, production), with facts from sources a musician trusts, every term explained in plain words, and premises stated in order. It ends with a listening test (one or two songs sharing the element and the listening mood, each with the moment to listen for), never with a question or a counter-argument. Every later reply rests on what the user has accepted and tests one next step about what listening rule his record seems to follow, and where it breaks. It asks at most one question, never about his day, and holds its view once under pushback. When he stops, it closes with two lines: the guesses he kept and the guesses he dropped, each with its plays. If he brings up a hard time, one fixed reply reads nothing into his plays.
 
-### 5.3 Truth and testing (Epic 4)
+### 5.3 A prompt from what he kept (part of Epic 2)
+
+The taste digging ends in something he can use. After the two closing lines, one line tells him that, if he makes music with AI tools, he can ask for a prompt. On request the friend turns the guesses he kept into one prompt for his own generator: words about sound (the vocal, the instruments, the arrangement, what happens where), no artist names, and never a genre tag standing for a sound, with each phrase traced to a guess he kept and its plays. The template comes from the generators' own published prompt guidance and is tried in my own generator on three songs before any reader sees it. He copies the prompt himself; the product generates no audio and never claims the track will be better.
+
+### 5.4 Truth and testing (Epic 4)
 
 Every number on a card and in the block is computed by code, worked by hand on fictional records, broken on purpose, and recounted by separate code on a real record. A brief checker refuses any version of the friend's brief that loses a rule, and a log checker refuses each bad move in a test conversation. Every new or changed feature is red-teamed by an outside model before a real reader sees it, and every finding is weighed against the actual text and code.
 
@@ -42,8 +46,8 @@ The listening passport, continuing a conversation after a new export, the friend
 
 ## 8. Risks
 
-Will a reader feel judged by an argument about how he listens? The risk is real, because a listening rule sits close to a statement about a person. It holds only while every step names a pattern with its plays and the reader can reject it, and the log checker refuses a sentence about who he is. Will the friend invent music facts? Language models do, so the brief requires sources a musician would trust, a moment from a page rather than memory, and an admitted gap where no source exists; each sample's facts are checked against their pages. Is one reader enough? It is enough to decide whether to build, and nothing more; the plan says so.
+Will a reader feel judged by an argument about how he listens? The risk is real, because a listening rule sits close to a statement about a person. It holds only while every step names a pattern with its plays and the reader can reject it, and the log checker refuses a sentence about who he is. Will the friend invent music facts? Language models do, so the brief requires sources a musician would trust, a moment from a page rather than memory, and an admitted gap where no source exists; each sample's facts are checked against their pages. Will the prompt be a model's guess dressed up as a design? It would be if a model wrote it freely, so the template comes from the generators' published guidance and is judged by whether I keep a track made from it. Is one reader enough? It is enough to decide whether to build, and nothing more; the plan says so.
 
 ## 9. Open questions
 
-Whether the musician's voice of the friend moves a reader as it has begun to move me; whether a briefed chat holds its view under pushback; whether web search works inside the chat the reader uses; and whether the brief, now close to 2,000 words, can be cut without losing a rule.
+Whether the musician's voice of the friend moves a reader as it has begun to move me; whether a briefed chat holds its view under pushback; whether web search works inside the chat the reader uses; whether a prompt built from kept guesses beats the prompt a person would write alone, since no maker of AI music has yet been heard in his own words; and whether the brief, now close to 2,000 words, can be cut without losing a rule.

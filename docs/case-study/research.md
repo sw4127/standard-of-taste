@@ -26,7 +26,7 @@ Counts and dates do not move a reader. A card that leads with numbers leaves him
 
 A question about his day, or a request to recall a moment, felt like an interview. The conversation now gives first (a guess, a take, a song to try) and asks rarely.
 
-A claim about one song invites a guess, while a rule over many artists does not. When I marked a dozen true claims about a record by whether they would excite the reader, every pick was about a single song and every rejection was a rule across many artists.
+A claim about one song invites a guess, while a rule over many artists does not. When I marked a dozen true claims about a record by whether they would excite the reader, every pick was about a single song and every rejection was a rule across many artists or albums.
 
 ## III. Gaps, said plainly
 

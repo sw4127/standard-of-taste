@@ -8,7 +8,7 @@ The rebuild follows nine stages: research, a technology menu, ideation, this agi
 
 ## Summary of development plan
 
-The MVP is two features that hand off to each other. Taste cards read a person's own Spotify export back to him in his browser and name patterns in how he listens, each with the plays behind it; each card asks one scene question he answers with a tap, a split between two answers, "Not sure", or a few words of his own. The music friend, his own Claude chat briefed with the card's facts and his answers, continues the card he picks: it hands back what he did, makes one guess one layer deeper about the part of a song behind the pattern, and ends with a listening test. Under the chat, the friend builds a case about the listening rule his record seems to follow and where it breaks, one step at a time, each step resting on what he has already accepted. The export never leaves his browser, and the product pays no model cost.
+The MVP is two features that hand off to each other. Taste cards read a person's own Spotify export back to him in his browser and name patterns in how he listens, each with the plays behind it; each card asks one scene question he answers with a tap, a split between two answers, "Not sure", or a few words of his own. The music friend, his own Claude chat briefed with the card's facts and his answers, continues the card he picks: it hands back what he did, makes one guess one layer deeper about the part of a song behind the pattern, and ends with a listening test. Under the chat, the friend builds a case about the listening rule his record seems to follow and where it breaks, one step at a time, each step resting on what he has already accepted. The export never leaves his browser, and the product pays no model cost. The taste digging ends in something he can use: if he makes music with AI tools, the friend turns the guesses he kept into a prompt for his own generator, so the track starts from the sound he already loves rather than from genre words.
 
 After the MVP comes the listening passport: the whole record cut into stages of listening, each a page named by its music with one claim he can judge, and the guesses he kept with the friend stamped on the page they are about. It comes second because it needs kept guesses, which exist only once the friend works, and because whether a person opens it again can only be judged over weeks of use.
 
@@ -17,6 +17,7 @@ After the MVP comes the listening passport: the whole record cut into stages of 
 | His export | plays, with how each began and ended | Taste cards |
 | Taste cards | the picked card's pattern and plays, his taps, splits, "Not sure" and own words | Music friend |
 | Music friend | the guesses he kept and dropped, each with its plays | Listening passport |
+| Music friend | the guesses he kept | A prompt for his own AI music generator |
 | Listening passport | the case so far | Music friend, on the next visit |
 
 ## Initiative 2: the record read back
@@ -50,6 +51,7 @@ After the MVP comes the listening passport: the whole record cut into stages of 
 | 2.8 | A hard time | As a listener who brings up a hard time, I want one fixed reply that reads nothing into my plays, so that I am never analysed. | Now |
 | 2.9 | Continue later | As a returning listener with a new export, I want the friend to start from the case I already accepted, so that a second visit moves forward. | Next |
 | 2.10 | The friend on the page | As a listener, I want to talk to the friend on the page itself, so that I do not have to copy anything. | Later |
+| 2.11 | A prompt from what I kept | As a listener who makes music with AI tools, I want the friend, when I ask after its closing lines, to turn the guesses I kept into one prompt for my own generator, in words about sound with no artist names, each phrase traced to a guess I kept, so that I can start a track from the sound I already love. | Now |
 | **Epic 3** | **Listening passport** | | **Next** |
 | 3.1 | Keep the case | As a listener, I want the case the friend built saved in my passport, so that the next conversation starts from what I accepted. | Next |
 | 3.2 | My stages, named by their music | As a listener, I want my record cut into stages, each a page with its dates and its artists, with "between stages" where nothing holds together, so that I can see the stages I lived through. | Next |
@@ -59,17 +61,19 @@ After the MVP comes the listening passport: the whole record cut into stages of 
 | 3.6 | Talk about a stage | As a listener, I want to start a conversation from one page of my passport, so that a later visit has a fresh start. | Next |
 | 3.7 | What changed since | As a returning listener, I want a new export to show what changed since my last one, with receipts, so that I see a real change in my record. | Later |
 | 3.8 | Share one page | As a listener, I want to share one page with a friend, so that someone else can judge the stage too. | Later |
+| 3.9 | A prompt from a stage | As a listener, I want to turn one page of my passport into a prompt the same way, so that I can make a track from a stage of my listening. | Next |
 | **Epic 4** | **Truth and testing (internal)** | | **Now** |
 | 4.1 | Every number by code, recounted | As the builder, I want every number computed by code, broken on purpose and recounted by separate code, so that the page never states a false fact. | Now |
 | 4.2 | The log checker | As the builder, I want a program that refuses each bad move in a test conversation, so that a test is judged by more than my impression. | Now |
 | 4.3 | Red-team before any test | As the owner, I want every new or changed feature red-teamed by an outside model before a real reader sees it, so that a reader never meets a flaw a reviewer could have caught. | Now |
 | 4.4 | A stage method on fictional records | As the builder, I want the stage cut tried on fictional records with planted stages, so that its floors are set before anyone's plays are read. | Next |
+| 4.5 | The prompt template | As the builder, I want the prompt template written from the generators' own published prompt guidance and tried in my own generator on three songs, so that the prompt is studied and designed rather than a model's guess. | Now |
 
-37 user stories: 26 Now, 8 Next, 3 Later.
+40 user stories: 28 Now, 9 Next, 3 Later.
 
 ## How the backlog was ordered
 
-Now is the smallest product that tests the riskiest assumption: that a page built from a person's own plays, followed by a friend who continues it, shows him something about his taste he sensed but could not have said. Epics 1 and 2 are both needed for that test, because the friend without the cards starts over and the cards without the friend were met flat. Epic 4 holds the checks the test rests on. Everything in Now runs without a server or a model cost. Next is what a second visit needs, and Later is what costs money or needs other people: a model call per chat, a hosted page to share, several exports over months.
+Now is the smallest product that tests the riskiest assumption: that a page built from a person's own plays, followed by a friend who continues it, shows him something about his taste he sensed but could not have said. Epics 1 and 2 are both needed for that test, because the friend without the cards starts over and the cards without the friend were met flat. Epic 4 holds the checks the test rests on. The prompt (2.11) is Now because it is where the digging pays off for anyone who makes music, yet it is judged separately, by whether I keep a track made from it in my own generator, so that it never muddies the main test. Everything in Now runs without a server or a model cost. Next is what a second visit needs, and Later is what costs money or needs other people: a model call per chat, a hosted page to share, several exports over months.
 
 ## What is still thin
 

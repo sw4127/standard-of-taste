@@ -12,7 +12,7 @@ The gap it fills (BP-UNMET): **Existing tools label your listening, turn your wo
 
 ## What I am building now
 
-The site linked above is the first version of this project. It passed every check I wrote for it except the one that mattered, my own verdict test: it was accurate, and I would not have used it. So I rebuilt the product from the research up, on real listening records. The new product reads a person's own Spotify export back to him as taste cards, then hands the card he picks to a "music friend" in his own Claude chat, which argues a case about his taste that he can reject. It is in testing with a real reader and is not live yet. The write-up, in English and Chinese:
+The site linked above is the first version of this project. After three rounds of fixes that never brought its insights into the product, I rebuilt it from the research up. The rebuild's first prototype was accurate, and it failed the one test that mattered, my own verdict: I would not have used it. So the work went back to real listening records. The new product reads a person's own Spotify export back to him as taste cards, then hands the card he picks to a "music friend" in his own Claude chat, which argues a case about his taste that he can reject and can end in a prompt for his AI music generator. It is in testing on real listening records and is not live yet. The write-up, in English and Chinese:
 
 - Case study: [English](docs/case-study/case-study.md) · [中文](docs/case-study/case-study.zh.md)
 - PRD, Now scope: [English](docs/case-study/prd.md) · [中文](docs/case-study/prd.zh.md)
