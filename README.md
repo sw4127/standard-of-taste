@@ -12,10 +12,10 @@ The gap it fills (BP-UNMET): **Existing tools label your listening, turn your wo
 
 ## What I am building now
 
-The site linked above is the first version of this project. After three rounds of fixes that never brought its insights into the product, I rebuilt it from the research up. The rebuild's first prototype was accurate, and it failed the one test that mattered, my own verdict: I would not have used it. So the work went back to real listening records. The new product reads a person's own Spotify export back to him as taste cards, then hands the card he picks to a "music friend" in his own Claude chat, which argues a case about his taste that he can reject and can end in a prompt for his AI music generator. It is in testing on real listening records and is not live yet. The write-up, in English and Chinese:
+The site linked above is the first version of this project. After three rounds of fixes that never brought its insights into the product, I rebuilt it from the research up, with a verdict test written before any idea was scored. What that test chose is the current prototype: it reads a person's own listening record (a Spotify export, or the plays a browser extension records on Bilibili) and shows them what they did not know about the songs they keep replaying: the sourced story behind each one. It is a working prototype on real listening records, I use it on my own, and it is not online yet. The write-up, in English and Chinese:
 
 - Case study: [English](docs/case-study/case-study.md) · [中文](docs/case-study/case-study.zh.md)
-- PRD, Now scope: [English](docs/case-study/prd.md) · [中文](docs/case-study/prd.zh.md)
+- PRD: [English](docs/case-study/prd.md) · [中文](docs/case-study/prd.zh.md)
 - Agile plan: [English](docs/case-study/agile-plan.md) · [中文](docs/case-study/agile-plan.zh.md)
 - Research: [English](docs/case-study/research.md) · [中文](docs/case-study/research.zh.md)
 
