@@ -29,7 +29,7 @@ Every feature below belongs to the current scope: none is assigned to a later re
 | Pattern cards | Patterns across his listening, each with the plays behind it and one scene to answer | in testing; an earlier form was accurate and left an outside listener flat |
 | The key and the closing cards | The key (named after the key in Hume's story of the wine cask, which the page opens with) shows how his listening begins; the closing cards show how new music reaches him | in testing |
 | The conversation | A door on a card he answered: four moves in his own AI service, one guess he can refuse, then it ends | built; no reader has run it in this form |
-| A song or album that matters | For one or two songs or albums he marks himself: more about it, a place to write, and one checked fact beside one sentence of his | the first part is in testing; the fact beside his sentence is designed and tested and is not yet in the page |
+| A song or album that matters | For one or two songs or albums he marks himself: more about it now, a deeper story of it later, and a place to write | the first part is in testing; the deeper story is not written; a further step (one checked fact beside one sentence of his) is designed and tested and is parked |
 | What he keeps | A file he owns: what he chose, a line he kept or wrote, what a conversation gave him | in testing; being reworked |
 | Prompts for AI music | Prompts in words about sound for his own generator, built from what he kept | built; never used in a generator |
 | The browser extension | Records each play on Bilibili and how it began and ended | built and tested; showing a song's story beside the playing video is not built |
@@ -55,7 +55,7 @@ From any card he answered, a button copies one block (a brief, the card's facts 
 
 ### 5.5 A song or album that matters
 
-For the one or two songs or albums that matter most, he places a mark himself; nothing asks him to. The page first gives him more about it than the card showed. It then offers one tap for when it came into his life, and an invitation to write that he may decline once or for good. Only when he accepts does a box open, with a fixed line saying that a listening record cannot show how a person was doing and a pointer to support. His words stay on his device. The designed next step shows one sentence of his beside one checked fact about that song or album, in fixed wording: a model only chooses the pairing and writes nothing, and code checks each choice.
+For the one or two songs or albums that matter most, he places a mark himself; nothing asks him to. The page first gives him more about it than the card showed. It then offers one tap for when it came into his life, and an invitation to write that he may decline once or for good. Only when he accepts does a box open, with a fixed line saying that a listening record cannot show how a person was doing and a pointer to support. His words stay on his device. A deeper story of that song or album, written and checked like a song story and only because he marked it, is planned and not yet written. A further step is designed and tested and is parked: one sentence of his beside one checked fact, in fixed wording, where a model only chooses the pairing and writes nothing. By copy and paste it costs him four actions for one fact, so it waits until the product has its own access to a model.
 
 ### 5.6 What he keeps
 
