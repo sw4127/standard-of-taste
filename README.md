@@ -12,7 +12,7 @@ The gap it fills (BP-UNMET): **Existing tools label your listening, turn your wo
 
 ## What I am building now
 
-The site linked above is the first version of this project. After three rounds of fixes that never brought its insights into the product, I rebuilt it from the research up, with a verdict test written before any idea was scored. What that test chose is the current prototype: it reads a person's own listening record (a Spotify export, or the plays a browser extension records on Bilibili) and shows them what they did not know about the songs they keep replaying: the sourced story behind each one. It is a working prototype on real listening records, I use it on my own, and it is not online yet. The write-up, in English and Chinese:
+The site linked above is the first version of this project, and everything below the next line describes that version. After three rounds of fixes that never brought its insights into the product, I rebuilt it from the research up. The product today starts from one song a person can't stop playing. It tells them how the song came to be, offers words for why they keep playing it, and uses the words they pick to choose what they hear next. It works in English and in Chinese. A version for RedNote, a Chinese social app, is in that platform's review, the website is being prepared to open, and no stranger has used it yet. The app is called The Key, and its code is not in this repository. The write-up, in English and Chinese:
 
 - Case study: [English](docs/case-study/case-study.md) · [中文](docs/case-study/case-study.zh.md)
 - PRD: [English](docs/case-study/prd.md) · [中文](docs/case-study/prd.zh.md)
