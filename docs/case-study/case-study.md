@@ -14,13 +14,13 @@ Standard of Taste starts from one song a person can't stop playing. It tells the
 
 *One visitor's path, with the AI switched off: a story, the question under it, the next song, and the sentence after three songs.*
 
-My working claim is that people keep telling a product about themselves only while telling it changes what they get. Every screen in that test worked, every fact on it was sourced, and the trade at the center was still empty. Finding that out changed the product: today, for all thirteen songs, two different reasons lead to two different next songs. In Section II, I describe how the work was set up so that a test could overrule me. In Section III, I walk through the decisions those tests forced. In Section IV, I say what is proven and what is not, and in Section V, I turn to the test that comes next.
+My working claim is that people keep telling a product about themselves only while telling it changes what they get. Every screen in that test worked, every story on it named its sources, and the trade at the center was still empty. Finding that out changed the product: today, for all thirteen songs, two different reasons lead to two different next songs. In Section II, I describe how the work was set up so that a test could overrule me. In Section III, I walk through the decisions those tests forced. In Section IV, I say what is proven and what is not, and in Section V, I turn to the test that comes next.
 
 ## II. How the work was set up
 
 The project began as a public website of hearing tests built on Hume's essay. Three rounds of fixes each kept everything already built, and none of them brought the research into the product. I stopped and rebuilt it with the method taught in Columbia Business School's product courses: research, ideation, a plan, a stress test, a feasibility review, requirements, a prototype, and then validation.
 
-Three rules have held since. First, the mark for a pass is written before the result is seen, so that a result can't move the bar. Second, the history of a song never comes from a model's memory: an AI agent drafts each story from published sources, and a second agent opens those sources before a fact is kept. Third, the product never tells a person who they are. It offers a reading of their songs, shows which songs it rests on, and takes no for an answer.
+Three rules have held since. First, the mark for a pass is written before the result is seen, so that a result can't move the bar. Second, the history of a song never comes from a model's memory: an AI agent drafts each story from published sources, and a second agent opens those sources to check the facts. For ten of the 1,391 stories, part of that check still rests on a page that could no longer be opened, and those ten are marked. Third, the product never tells a person who they are. It offers a reading of their songs, shows which songs it rests on, and takes no for an answer.
 
 I built with AI throughout. I directed AI coding agents that wrote and tested the code, separate agents that had not built a feature tried to break it, and I made the product decisions. In this repository a commit hook refused any code change that did not state its goal, three red-team findings and what was left unchecked, and the log holds 449 of those findings. That division matters below, because the agents were good at telling me whether the work was correct, and much worse at telling me whether anyone would want it.
 
@@ -28,7 +28,7 @@ I built with AI throughout. I directed AI coding agents that wrote and tested th
 
 ### Part A. The story leads
 
-An early prototype read my listening back to me in five lines. Each line was true, each came with the plays behind it, and I would not have chosen to open it again. One outside tester then tried three designs on their own listening history. The cards that named patterns in it were accurate and fell flat. What we both responded to was smaller: the story behind one song.
+An early prototype read my listening back to me in five lines. Each line was true, each came with the plays behind it, and I would not have chosen to open it again. The designs that followed included cards that named the patterns in a listening history and a conversation that argued a case about someone's taste. What I responded to was smaller than either: the story behind one song.
 
 I made that story the lead. The library now holds 1,391 stories, each written separately in English and in Chinese, and about 1,600 short facts for songs whose history yields nothing better. When the sources hold no story, the song gets one checked fact and the page says plainly that it isn't a story.
 
@@ -46,7 +46,7 @@ That moved the risk to songs we don't have. I had the library compared with the 
 
 ### Part D. Give first, then use every answer
 
-A later session showed a different miss. A song's history is no answer to someone who plays the song for the mood they are in. The first fix put a question about mood at the top of the page. When I opened that version, it felt wrong: the page wanted something from me before it had given me anything. The story went back to the top, and the question now stands below it, where a person can pick one of two reasons, tap a moment, such as when they miss someone or want quiet, or write their own words.
+A song's history is no answer to someone who plays the song for the mood they are in, and at first the app had nothing else to offer them. The first fix put a question about mood at the top of the page. When I opened that version, it felt wrong: the page wanted something from me before it had given me anything. The story went back to the top, and the question now stands below it, where a person can pick one of two reasons, tap a moment, such as when they miss someone or want quiet, or write their own words.
 
 I then had every question in the app traced to whatever used its answer. There were 22. Four led nowhere, so I cut them. Several more stopped too early: a person could describe their taste in their own words, and the sentence about their taste never read it. Those answers now have a use, and the thirteen songs from the opening pass in both languages.
 
@@ -58,9 +58,9 @@ Almost nobody in the ten listener interviews behind this project (from an earlie
 
 A sentence like that could be charming and fit anyone. So each version was tested on the songs of 40 real listeners from public data, always against a sentence written for somebody else. An AI reader that saw only the sentence ranked its owner's other favorites above other songs 77 times in 100, against 56 for a stranger's sentence, where 50 is a coin toss. A version written only to be liked lost most of that lead, and I did not keep it. The phrases used without the AI reached only 58, just under the mark of 60 set for them, which is one reason the website will open with its AI on. An ordinary chatbot's sentence fits its owner about as well as ours (75). What a chatbot doesn't give is the rest of the trade: the songs that prove the sentence, a word to change, and a next song that changes with it.
 
-### Part F. What I did not build
+### Part F. What was not built
 
-One idea was elegant: hold several rival explanations of a person's taste, and pick each next song to tell them apart. Tested on the recorded likes and dislikes of more than 2,000 listeners, songs chosen this way barely beat songs chosen at random. It missed the mark set for it, and it was never built. For the same reason, the app doesn't claim to learn a person's taste from their reactions.
+A study I asked the AI agents for produced an elegant idea: hold several rival explanations of a person's taste, and pick each next song to tell them apart. Tested on the recorded likes and dislikes of 2,000 listeners, songs chosen this way barely beat songs chosen at random. It missed the mark set for it, and it was never built. For the same reason, the app doesn't claim to learn a person's taste from their reactions.
 
 ## IV. What is proven, and what is not
 

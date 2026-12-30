@@ -10,12 +10,12 @@ The product is built and is being released. A version for RedNote, a Chinese soc
 
 ## What changed since December 14, and why
 
-[The earlier plan](https://github.com/sw4127/standard-of-taste/tree/9e381bb0012fda0a35c22fa6c43a66735d69dbc6/docs/case-study) had 61 user stories ordered by feature. Each feature could be finished while the whole still didn't work, and that is what happened: every part passed its checks, and a person's answer still had no effect on the next song. This plan is ordered by where people leave. Each epic closes one hole a visitor could fall into, and the next epic is worth little until it is closed.
+The earlier plan, from December 14, had 61 user stories ordered by feature. Each feature could be finished while the whole still didn't work, and that is what happened: every part passed its checks, and a person's answer still had no effect on the next song. This plan is ordered by where people leave. Each epic closes one hole a visitor could fall into, and the next epic is worth little until it is closed.
 
 | Before | Now | Why |
 |---|---|---|
 | Start from a listening file or a browser extension | Start from one song title | Most people have no file to bring |
-| Cards about patterns across a record | One sentence about what three songs share | The pattern cards were accurate and fell flat with an outside listener |
+| Cards about patterns across a record | One sentence about what three songs share | Being accurate was not reason enough to open the pattern cards again |
 | No model on the page | A model for the talk, the person's own story and the lyrics | The history of a song still comes only from checked sources |
 | Answers kept for the person to look back on | Every answer changes something | An answer without an effect teaches people not to give one |
 | Validation by my own verdict | Validation by the first 20 strangers | I have learned what I can from my own reactions |
@@ -109,7 +109,7 @@ A test's pass mark is written before its result. When a result misses its mark, 
 | What | Decision | Reason |
 |---|---|---|
 | Four questions, such as when a song came into someone's life | Cut | Nothing in the product used the answers |
-| Choosing songs to test rival explanations of a taste | Never built | On more than 2,000 listeners' reactions it barely beat random choice |
+| Choosing songs to test rival explanations of a taste | Never built | On 2,000 listeners' reactions it barely beat random choice |
 | A smaller version for RedNote | Refused | It removed what the test depends on. The answer was to shrink the test and keep the product whole |
 | The browser extension that recorded plays | Parked | The product no longer needs a record to begin |
 | A model that replies to what a listener wrote about a song | Replaced | All 72 replies were safe, and none added anything |

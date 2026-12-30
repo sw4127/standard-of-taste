@@ -4,7 +4,7 @@
 
 Standard of Taste (in the app: The Key) starts from one song a person can't stop playing. It tells them how the song came to be, offers words for why they keep playing it, and lets those words choose what they hear next.
 
-This version replaces [the one of December 14](https://github.com/sw4127/standard-of-taste/tree/9e381bb0012fda0a35c22fa6c43a66735d69dbc6/docs/case-study), which began with a listening record. In this document, "built" means that the feature is in the current app and has passed automated tests and walkthroughs by AI agents. It never means that a stranger has used it, because none has yet.
+This version replaces the one of December 14, which began with a listening record. In this document, "built" means that the feature is in the current app and has passed automated tests and walkthroughs by AI agents. It never means that a stranger has used it, because none has yet.
 
 ## 1. Problem
 
@@ -102,7 +102,7 @@ Every line exists in English and in Chinese, and each is written for its own rea
 
 ### 5.7 Quality bars
 
-- Every fact in a story has a source that a second agent has opened. A fact that fails a later check is corrected or removed in every version.
+- Every story names its sources, and a second agent opens them to check the facts. Ten of the 1,391 stories still rest partly on a page that could no longer be opened, and they are marked. A fact that fails a later check is corrected or removed in every version.
 - Each release is walked in both languages at phone width, with the AI on and off, and out of order: early taps, double taps, reloads, and Back.
 - The same file that passed is the file that goes out. A changed file is checked again.
 - On a simulated slow phone line, the two reasons for a song appear within about 8 seconds of opening the website. The first build took 13.
@@ -119,7 +119,7 @@ Finished audio is out: better music generators exist, so the product hands over 
 
 ## 8. Risks
 
-*Will the reasons fit?* The first evidence is mixed: in an early session the order of the page worked and the offered reason missed. That is why this belief is tested first and why "neither" always leads to songs.
+*Will the reasons fit?* Nobody knows yet, and the rest of the product stands on the answer. That is why this belief is tested first and why "neither" always leads to songs.
 
 *Isn't a chatbot's sentence just as good?* Taken alone, it is. It fits its owner about as well (75 against our 77). When an AI model compared the two 80 times without knowing which was ours, ours was better written 49 times and more interesting only 31. The product therefore can't rest on the sentence alone. Its advantage has to be what surrounds the sentence: the songs that prove it, the word a person can change, and the next song that follows.
 
