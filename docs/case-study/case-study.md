@@ -28,7 +28,7 @@ I built with AI throughout. I directed AI coding agents that wrote and tested th
 
 ### Part A. The story leads
 
-An early prototype read my listening back to me in five lines. Each line was true, each came with the plays behind it, and I would not have chosen to open it again. A friend, a heavy listener, then tried three designs on years of listening history. The cards that named patterns in it were accurate and fell flat. What we both responded to was smaller: the story behind one song.
+An early prototype read my listening back to me in five lines. Each line was true, each came with the plays behind it, and I would not have chosen to open it again. One outside tester then tried three designs on their own listening history. The cards that named patterns in it were accurate and fell flat. What we both responded to was smaller: the story behind one song.
 
 I made that story the lead. The library now holds 1,391 stories, each written separately in English and in Chinese, and about 1,600 short facts for songs whose history yields nothing better. When the sources hold no story, the song gets one checked fact and the page says plainly that it isn't a story.
 
@@ -40,13 +40,13 @@ Today's rule is narrower and more useful. A model may ask questions, tell a pers
 
 ### Part C. One song instead of a listening record
 
-Until December the product began with a file: a listener's exported history, or the plays recorded by a browser extension I had built for Bilibili, the Chinese video site. The extension logged which of nine ways each play had started, so that only songs a listener had chosen, and never autoplayed ones, got a story. It worked, and most people still had nothing to bring. The front door is now one box for one song title, and a Spotify file is an optional extra later on.
+Until December the product began with a file: a listener's exported history, or the plays recorded by a browser extension I had scoped, and AI agents had built, for Bilibili, the Chinese video site. The extension logged which of nine ways each play had started, so that only songs a listener had chosen, and never autoplayed ones, got a story. It worked, and most people still had nothing to bring. The front door is now one box for one song title, and a Spotify file is an optional extra later on.
 
 That moved the risk to songs we don't have. I had the library compared with the listening histories of 929 people from a public research dataset. Short facts included, it held the most-played song of about 5 in 100 of them, and a library of the 5,000 most popular songs would have reached only 31. More stories, therefore, can't fix the door. A song without a story now gets a short fact where we have one, two reasons to choose from and songs to play next, and we never invent a history for it.
 
 ### Part D. Give first, then use every answer
 
-A later session with a friend showed a different miss. A song's history is no answer to someone who plays the song for the mood they are in. The first fix put a question about mood at the top of the page. When I opened that version, it felt wrong: the page wanted something from me before it had given me anything. The story went back to the top, and the question now stands below it, where a person can pick one of two reasons, tap a moment, such as when they miss someone or want quiet, or write their own words.
+A later session showed a different miss. A song's history is no answer to someone who plays the song for the mood they are in. The first fix put a question about mood at the top of the page. When I opened that version, it felt wrong: the page wanted something from me before it had given me anything. The story went back to the top, and the question now stands below it, where a person can pick one of two reasons, tap a moment, such as when they miss someone or want quiet, or write their own words.
 
 I then had every question in the app traced to whatever used its answer. There were 22. Four led nowhere, so I cut them. Several more stopped too early: a person could describe their taste in their own words, and the sentence about their taste never read it. Those answers now have a use, and the thirteen songs from the opening pass in both languages.
 
