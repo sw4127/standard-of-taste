@@ -18,11 +18,7 @@ A later scan (2026-12-01) found recaps of listening history crowded: Wrapped, wh
 
 ## II. What using it myself taught
 
-I tried every early version on my own listening record, and two findings outlived those versions.
-
-The story behind one song held my attention where a summary of my listening did not. That story now leads the product.
-
-A claim about one song invites a guess, while a rule over many artists does not. When I marked a dozen true claims about a record by whether they would excite the reader, every pick was about a single song and every rejection was a rule across many artists or albums.
+I tried every early version on my own listening record, and one finding outlived those versions. The story behind one song held my attention where a summary of my listening did not. That story now leads the product.
 
 ## III. Gaps, said plainly
 
