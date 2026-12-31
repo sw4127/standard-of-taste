@@ -96,9 +96,9 @@ Everything in this table stays in the person's browser unless they use the AI. T
 
 Four things leave the device. The words of a talk go to the AI provider, and only when a person uses the AI. The website counts steps without names. It keeps the title of a song we lack, without its sender. A person can also report a mistake in a story. "Erase everything" clears the browser, and it is tested on a second visit to make sure nothing returns.
 
-### 5.6 Two languages and three places
+### 5.6 Two languages and two places
 
-Every line exists in English and in Chinese, and each is written for its own reader. The website is the full product. The RedNote version is built from the same app by a script, so the two don't drift apart. It uses the platform's own free model and leaves out what the platform blocks: the Spotify file, links to outside pages, copy buttons and saved files. A Bilibili version, with a listening game inside the theatre, is built and waiting for that platform's permission.
+Every line exists in English and in Chinese, and each is written for its own reader. The website is the full product. The RedNote version is built from the same app by a script, so the two don't drift apart. It uses the platform's own free model and leaves out what the platform blocks: the Spotify file, links to outside pages, copy buttons and saved files.
 
 ### 5.7 Quality bars
 
