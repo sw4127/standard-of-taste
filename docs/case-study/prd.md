@@ -45,7 +45,7 @@ If the truth were a coin toss, 15 of 20 would come up by luck about 2 times in 1
 | The theatre | The home screen: an opera house whose audience sings when touched, with nothing to complete | Built |
 | Their own story, and a song from it | A short talk, the person's story told back, then lyrics with a sound description | Built. Needs the AI |
 | My year | A look at a year of listening, from a Spotify file that stays on the device | Built |
-| A line for the next listener | A person may leave their reason for the next listener of that song. A human reads each line first | Built, switched off |
+| A line for the next listener | A person may leave their reason for the next listener of that song. A human reads each line first | Built, switched on December 31 |
 | Hearing a song without leaving | A video player inside the page | Planned |
 | Paid plans | After one free try: $4 a month, or $9 once for three months | Built, prices published, not on sale yet |
 
@@ -94,7 +94,7 @@ Everything in this table stays in the person's browser unless they use the AI. T
 | A year of listening, from a file | Their year page. While the AI is off, also the sentence |
 | Their own story | The passport and the lyrics |
 
-Four things leave the device. The words of a talk go to the AI provider, and only when a person uses the AI. The website counts steps without names. It keeps the title of a song we lack, without its sender. A person can also report a mistake in a story. "Erase everything" clears the browser, and it is tested on a second visit to make sure nothing returns.
+Five things leave the device. The words of a talk go to the AI provider, and only when a person uses the AI. The website counts steps without names. It keeps the title of a song we lack, without its sender. A person can also report a mistake in a story, or choose to leave a line for the next listener, which carries no name. "Erase everything" clears the browser, and it is tested on a second visit to make sure nothing returns.
 
 ### 5.6 Two languages and two places
 
