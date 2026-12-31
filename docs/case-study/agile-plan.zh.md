@@ -1,8 +1,8 @@
-# 敏捷计划：Standard of Taste
+# 鉴衡（Standard of Taste）敏捷计划
 
 *Siqi (Bob) Wang · 产品负责人 · 2026 年 12 月 31 日更新 · [English](agile-plan.md) · [案例分析](case-study.zh.md) · [PRD](prd.zh.md)*
 
-Standard of Taste（应用名为 The Key）用自然语言把一个人的品味写给他自己看，这些文字他可以修改，可以拒绝，也可以拿去用。这条路从用户听了太多遍的一首歌开始，到他写出一首自己的歌结束。
+鉴衡（应用名为 The Key）用自然语言把一个人的品味写给他自己看，这些文字他可以修改，可以拒绝，也可以拿去用。这条路从用户听了太多遍的一首歌开始，到他写出一首自己的歌结束。
 
 ## 目前的进度
 

@@ -1,4 +1,4 @@
-# Standard of Taste 背后的调研
+# 鉴衡（Standard of Taste）背后的调研
 
 *Siqi (Bob) Wang · [English](research.md) · 除特别注明外，来源均于 2026-10-27 打开核实*
 
