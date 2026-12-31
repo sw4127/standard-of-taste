@@ -46,6 +46,8 @@ A test's pass mark is written before its result. When a result misses its mark, 
 | 1.5 As someone who said why I love a song, I want the next song to follow from that, so that telling you was worth it | For 13 songs, two different reasons lead to two different next songs, and the screen names the reason it used | Built: 13 of 13 in both languages. It was 0 of 13 |
 | 1.6 As someone who plays a song for a mood, I want to say when I play it, so that you answer the mood and not only the history | Eight moments stand beside the reasons, and a tap changes the songs | Built |
 | 1.7 As someone who dislikes a pick, I want it gone, so that the list becomes mine | One tap swaps the song. Saying what was wrong is optional and changes other songs with the same fault | Built |
+| 1.8 As someone reading about my song, I want a person and a moment, so that it reads like the comments I stop for and not like an encyclopedia | The story follows one person, stops on a checked fact, and names its sources | Built, for 1,391 songs |
+| 1.9 As someone about to press play, I want to know what to listen for and why this song comes next, so that I trust the pick | Five roles each do one job behind one narrator: what happened, the turn, what to hear, what to play next, an opinion | Built. About 650 songs say what to listen for, and 115 stories carry an opinion |
 
 ### Epic 2. Taste in one sentence
 
@@ -114,7 +116,7 @@ A test's pass mark is written before its result. When a result misses its mark, 
 | Choosing songs to test rival explanations of a taste | Never built | On 2,000 listeners' reactions it barely beat random choice |
 | A smaller version for RedNote | Refused | It removed what the test depends on. The answer was to shrink the test and keep the product whole |
 | The browser extension that recorded plays | Parked | The product no longer needs a record to begin |
-| A model that replies to what a listener wrote about a song | Replaced | All 72 replies were safe, and none added anything |
+| A model that replies to what a listener wrote about a song | Replaced | It handed people's own words back to them |
 
 ## What decides the next step
 

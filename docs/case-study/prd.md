@@ -40,7 +40,8 @@ If the truth were a coin toss, 15 of 20 would come up by luck about 2 times in 1
 | Feature | In one line | State |
 |---|---|---|
 | The door | One box for any song. Misspellings, nicknames and two songs with one title are handled | Built |
-| Song stories | 1,391 checked stories in English and in Chinese, and about 1,600 short facts | Built |
+| Song stories | 1,391 checked stories in English and in Chinese, and about 1,600 short facts. The first step of the path | Built |
+| Five roles behind one narrator | A journalist, a data scientist, a musician, a record collector and a person with taste, each with one job | Built. The last is thin: opinions stand under 115 stories |
 | Why, or when | Two reasons to choose from, eight moments to tap, or the person's own words, all below the story | Built |
 | Next songs | Four songs, each with a reason. One that misses is swapped with a tap | Built |
 | Their taste in a sentence | After three songs, one line about what they share, to take, change or refuse | Built. Livelier with the AI on |
@@ -64,9 +65,13 @@ If the truth were a coin toss, 15 of 20 would come up by luck about 2 times in 1
 6. Changing a word in the sentence changes the next song at once.
 7. The path ends with a song of their own. What they said about a song becomes the lyric, and the sentence about their taste becomes the sound description.
 
-### 5.2 Rules for every question
+### 5.2 Rules for every story and every question
 
-Give first: nothing is asked before something has been given. Pay back at once: an answer changes something on the same screen. Use it again: at least one later step reads the answer. A question that fails the last rule is cut. In December, 22 questions were checked this way, four were cut, and the answers that stopped too early were put to use.
+A story borrows its pattern from the most-liked comments under songs, which are mostly about a life the song set off: one person, one concrete moment, an ending that leaves room. In a story that person is the one who wrote or sang the song, and every fact has a source. The other half of such a comment, the listener's own life, is never invented. The question under the story asks for it.
+
+Five roles work behind the narrator, and their names never appear on screen. The journalist finds what happened. The data scientist finds the turn in how the song was used. The musician points to one thing anyone can hear, on about 650 songs so far. The record collector picks the next song and says why. The person with taste offers an opinion and calls it one. A new role needs a job that none of these does.
+
+For questions the rules are these. Give first: nothing is asked before something has been given. Pay back at once: an answer changes something on the same screen. Use it again: at least one later step reads the answer. A question that fails the last rule is cut. In December, 22 questions were checked this way, four were cut, and the answers that stopped too early were put to use.
 
 ### 5.3 Rules for the sentence
 

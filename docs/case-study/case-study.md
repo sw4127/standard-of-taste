@@ -28,31 +28,47 @@ I built with AI throughout. I directed AI coding agents that wrote and tested th
 
 ## III. The decisions the tests forced
 
-### Part A. The story leads
+### Part A. What the top comments know
 
-An early prototype read my listening back to me in five lines. Each line was true, each came with the plays behind it, and I would not have chosen to open it again. The designs that followed included cards that named the patterns in a listening history and a conversation that argued a case about someone's taste. What I responded to was smaller than either: the story behind one song.
+An early prototype read my listening back to me in five lines. Each line was true, each came with the plays behind it, and I would not have chosen to open it again. So I went looking for words about music that people do choose to read, and the best I knew were the comments under songs on NetEase Cloud Music.
 
-I made that story the lead. The library now holds 1,391 stories, each written separately in English and in Chinese, and about 1,600 short facts for songs whose history yields nothing better. When the sources hold no story, the song gets one checked fact and the page says plainly that it isn't a story.
+I had the 300 most-liked comments under 20 songs compared with about 700 ordinary ones. The liked ones ran to a median of 55 characters, against 9. Half of them said "I", against 17 in 100, and they mentioned a "he" or a "she" about thirteen times as often. By a simple word count, only about one in seventeen named a melody, a voice or an instrument. In other words, the song only sets the comment off, and the comment is about a life. (Most of the ordinary ones were written early in a song's run, so this is a pattern to learn from rather than proof of what makes a comment popular.)
 
-### Part B. Where a model may write
+A comment like that has two halves. The first half can be learned: one person, one concrete moment, and an ending that leaves room for the reader. The stories in the app follow it, except that the person is the one who wrote or sang the song, and every fact has a source. There are 1,391 of them, each written separately in English and in Chinese, and about 1,600 more songs have one checked fact where the sources hold no story.
 
-One early feature let a listener write a few sentences about a song that mattered to them, and a model replied. All 72 replies in the evaluation passed the safety check. Put to me on my own words, they gave me nothing: my sentences came back, joined by a cause I had never claimed. The next design let the model choose which checked fact to show and write nothing at all.
+The second half is the listener's own life, and that half can't be researched or invented. The product has to ask for it. This is why a story is only the first step: under it stand two guesses at why the person keeps playing the song, and everything that follows, from the next song to the one they write at the end, is built from their answer.
 
-Today's rule is narrower and more useful. A model may ask questions, tell a person's own story back from what they said, choose songs and help write lyrics. The history of a song still comes only from the checked library. In other words, the model works on what the person said, where the person can correct it.
+### Part B. Five roles, one narrator
 
-### Part C. One song instead of a listening record
+What a person wants from someone who knows music changes from one moment to the next. First they want to know what happened, then what to listen for, then what to play. I gave the app five roles, each with one job at one of those moments:
+
+| Role | Its job | Where a person meets it |
+|---|---|---|
+| The journalist | Finds what happened to the people behind the song, and names the source | The story |
+| The data scientist | Finds the turn in the song's life: who used it, and what nobody expected | The story |
+| The musician | Points to one thing an untrained ear can hear, in plain words | The story, and a "Listen for this" line on about 650 songs |
+| The record collector | Picks the next song and says why it follows | The next songs |
+| The person with taste | Holds an opinion about the music, and offers it as an opinion | "If you ask me", under 115 stories |
+
+A new role has to bring a job none of the others does. I first tried letting several of them speak in turn on one story, each under its own name. What the musician and the data scientist added was good, and the interruptions ruined the story. The roles therefore stay behind one narrator, and the app never shows their names. The fifth is still thin, since an opinion worth reading is harder to produce than a fact.
+
+### Part C. Where a model may write
+
+A model may ask questions, tell a person's own story back from what they said, choose songs and help write lyrics. The history of a song comes only from the checked library. The line follows from what a person can correct: they know at once when their own story is told wrong, and they can seldom tell when a song's history is. An earlier feature, in which a model replied to what a listener had written, was dropped because it only handed their words back.
+
+### Part D. One song instead of a listening record
 
 Until December the product began with a file: a listener's exported history, or the plays recorded by a browser extension I had scoped, and AI agents had built, for Bilibili, the Chinese video site. The extension logged which of nine ways each play had started, so that only songs a listener had chosen, and never autoplayed ones, got a story. It worked, and most people still had nothing to bring. The front door is now one box for one song title, and a Spotify file is an optional extra later on.
 
 That moved the risk to songs we don't have. I had the library compared with the listening histories of 929 people from a public research dataset. Short facts included, it held the most-played song of about 5 in 100 of them, and a library of the 5,000 most popular songs would have reached only 31. More stories, therefore, can't fix the door. A song without a story now gets a short fact where we have one, two reasons to choose from and songs to play next, and we never invent a history for it.
 
-### Part D. Give first, then use every answer
+### Part E. Give first, then use every answer
 
 A song's history is no answer to someone who plays the song for the mood they are in, and at first the app had nothing else to offer them. The first fix put a question about mood at the top of the page. When I opened that version, it felt wrong: the page wanted something from me before it had given me anything. The story went back to the top, and the question now stands below it, where a person can pick one of two reasons, tap a moment, such as when they miss someone or want quiet, or write their own words.
 
 I then had every question in the app traced to whatever used its answer. There were 22. Four led nowhere, so I cut them. Several more stopped too early: a person could describe their taste in their own words, and the sentence about their taste never read it. Those answers now have a use, and the thirteen songs from Section I pass in both languages.
 
-### Part E. A sentence that can be refused
+### Part F. A sentence that can be refused
 
 People can talk about their taste. What they seldom see is the version of it that chooses their music, because that version is a position among songs and was never written as a sentence. The product therefore writes the sentence and lets the person argue with it. (Ten listener interviews from an earlier team project at Columbia Business School fed this idea. They are too few to show how common the wish is.) With the AI on, a model writes the sentence. With it off, the app puts one together from phrases written ahead, as it did here for a listener who had named "Yellow", "Creep" and "Fast Car":
 
@@ -60,7 +76,7 @@ People can talk about their taste. What they seldom see is the version of it tha
 
 A sentence like that could be charming and fit anyone. So each version was tested on the songs of 40 real listeners from public data, always against a sentence written for somebody else. An AI reader that saw only the sentence ranked its owner's other favorites above other songs 77 times in 100, against 56 for a stranger's sentence, where 50 is a coin toss. A version written only to be liked lost most of that lead, and I did not keep it. The phrases used without the AI reached only 58, just under the mark of 60 set for them, which is one reason the website opened with its AI on. An ordinary chatbot's sentence fits its owner about as well as ours (75). What a chatbot doesn't give is the rest of the trade: the songs that prove the sentence, a word to change, a next song that changes with it, and a song of the person's own at the end.
 
-### Part F. The path ends in a song
+### Part G. The path ends in a song
 
 For a while I treated the next song as the end of the path. It is closer to the middle. Once a person's reason, their taste and their story are written in plain language, those words can do something a position among songs can't, which is to become a new song.
 
@@ -68,7 +84,7 @@ The first version of this step failed. I tapped my way through it, and the lyric
 
 The sentence about their taste gives the new song its sound description. The app stops at the lyric and that description, which the person takes to a music tool of their choice, because better music generators already exist. In a check on four made-up people, two AI judges who weren't told which model had written which lyric kept the stronger model's version all eight times, so that model writes them.
 
-### Part G. What was not built
+### Part H. What was not built
 
 A study I asked the AI agents for produced an elegant idea: hold several rival explanations of a person's taste, and pick each next song to tell them apart. Tested on the recorded likes and dislikes of 2,000 listeners, songs chosen this way barely beat songs chosen at random. It missed the mark set for it, and it was never built. For the same reason, the app doesn't claim to learn a person's taste from their reactions.
 
