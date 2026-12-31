@@ -2,7 +2,7 @@
 
 *Siqi (Bob) Wang · product owner · updated December 31, 2026 · [中文](agile-plan.zh.md) · [case study](case-study.md) · [PRD](prd.md)*
 
-Standard of Taste (in the app: The Key) starts from one song a person can't stop playing, offers words for why, and lets those words choose what they hear next.
+Standard of Taste (in the app: The Key) shows people their taste in natural language, in words they can change, refuse and use. The path starts from one song a person can't stop playing and ends with a song of their own.
 
 ## Where the work stands
 
@@ -16,6 +16,7 @@ The earlier plan, from December 14, had 61 user stories ordered by feature. Each
 |---|---|---|
 | Start from a listening file or a browser extension | Start from one song title | Most people have no file to bring |
 | Cards about patterns across a record | One sentence about what three songs share | Being accurate was not reason enough to open the pattern cards again |
+| A song of one's own was one feature among many | It is where the path ends | Once a person's reason and taste exist as words, a song can be written from them |
 | No model on the page | A model for the talk, the person's own story and the lyrics | The history of a song still comes only from checked sources |
 | Answers kept for the person to look back on | Every answer changes something | An answer without an effect teaches people not to give one |
 | Validation by my own verdict | Validation by the first 20 strangers | I have learned what I can from my own reactions |
@@ -46,13 +47,13 @@ A test's pass mark is written before its result. When a result misses its mark, 
 | 1.6 As someone who plays a song for a mood, I want to say when I play it, so that you answer the mood and not only the history | Eight moments stand beside the reasons, and a tap changes the songs | Built |
 | 1.7 As someone who dislikes a pick, I want it gone, so that the list becomes mine | One tap swaps the song. Saying what was wrong is optional and changes other songs with the same fault | Built |
 
-### Epic 2. One sentence about taste
+### Epic 2. Taste in one sentence
 
-*Second, because it gives the answers from Epic 1 somewhere to live.*
+*Second, because this is where a person first reads their taste in plain language, and it is made from the answers in Epic 1.*
 
 | Story | Done when | State |
 |---|---|---|
-| 2.1 As someone who can't describe my taste, I want to be offered a line about what my songs share, so that I have words to start from | From three songs, a line is offered with the songs that fit and, where there is one, the song that doesn't | Built |
+| 2.1 As someone whose apps only answer with more songs, I want to read what my songs share in plain language, so that I can agree or argue with it | From three songs, a line is offered with the songs that fit and, where there is one, the song that doesn't | Built |
 | 2.2 As someone who half agrees, I want to change one word, so that the line becomes mine | A tapped word offers others, and the next song changes at once | Built |
 | 2.3 As someone who disagrees, I want to refuse it, so that I'm not stuck with somebody else's description | "No" leads to another line | Built |
 | 2.4 As someone who has my own words, I want the sentence to use them, so that I wasn't talking to nobody | Words typed about my taste shape the line, or become it | Built |
@@ -81,16 +82,17 @@ A test's pass mark is written before its result. When a result misses its mark, 
 | 4.3 As the maker, I want to know when our reasons miss, so that I can see where people stop | Three totals, with no names or songs: saw the reasons, took one, took neither | Built for the website |
 | 4.4 As a reader who spots a mistake, I want to report it, so that the story gets fixed | A report reaches a person | Built for the website |
 
-### Epic 5. The bigger trade
+### Epic 5. The song at the end
 
-*After the sentence, because the words it needs come from there.*
+*After the sentence, because a song is written from words, and this is where the path has been leading.*
 
 | Story | Done when | State |
 |---|---|---|
 | 5.1 As someone with a memory tied to a song, I want my own story told back, so that I can keep it | A few questions, then a short story made only from what I said, which I can correct | Built. Needs the AI |
-| 5.2 As someone with no words for sound, I want the sound filled in from my sentence, so that I'm never asked for what I can't say | The song step never opens with an empty question about sound | Built |
+| 5.2 As someone who doesn't know a music tool's terms, I want the sound filled in from my sentence, so that I'm never asked for what I can't say | The song step never opens with an empty question about sound | Built |
 | 5.3 As someone who wants the next song now, I want to hear it here, so that I don't lose my place | A player opens inside the page | Not built |
 | 5.4 As someone who liked the free try, I want a monthly plan I can leave, so that I can go on without watching a meter | One real purchase, renewal, cancellation and refund all work | Built, tested against a stand-in. Not on sale. It replaced a pack of three songs on December 31 |
+| 5.5 As someone who has read my reason and my taste in words, I want to make a song from them, so that I end with something of my own | The lyric comes from what I said about that song, every line can be changed, and pictures the AI added are marked | Built, after the first version ignored what people had picked. Needs the AI. The website's free try stops at the first four lines |
 
 ### Epic 6. Going out
 
@@ -120,4 +122,4 @@ The first 20 answers from strangers. If 15 or more say our reasons fit, the work
 
 ## What is still thin
 
-Every test so far had an AI model or a friend as its judge. The next songs were chosen by AI agents, and no listener has rated them. The theatre has not been judged by ear. Chinese rap and recent hits are the weakest part of the library. What one visitor costs is an estimate until real people use the AI.
+Every test so far had an AI model or a friend as its judge. The next songs were chosen by AI agents, and no listener has rated them. The lyrics were judged by AI readers on made-up people. The theatre has not been judged by ear. Chinese rap and recent hits are the weakest part of the library. What one visitor costs is an estimate until real people use the AI.

@@ -1,5 +1,24 @@
 # Standard of Taste
 
+**The product shows people their taste in natural language, in words they can change, refuse and use, and the path ends with a song of their own.**
+
+## What I am building now
+
+A recommendation system knows a listener by position: which songs and which other listeners sit near them. That is enough to pick the next song, and it gives the person nothing to read, argue with or use. Standard of Taste puts their taste into words instead. It starts from one song a person can't stop playing, tells them how it came to be, offers reasons why they keep playing it, and uses the reason they pick to choose what they hear next. After three songs, it says in one sentence what those songs share. At the end, those words become a song of their own: a lyric and a sound description to take to a music tool.
+
+It works in English and in Chinese. A version for RedNote, a Chinese social app, has passed that platform's review, the [website](https://the-key.playedtoomuch.workers.dev) is open with one free try of its AI but not announced yet, and no stranger's answer has come in yet. The app is called The Key, and its code is not in this repository. The write-up, in English and Chinese:
+
+- Case study: [English](docs/case-study/case-study.md) · [中文](docs/case-study/case-study.zh.md)
+- PRD: [English](docs/case-study/prd.md) · [中文](docs/case-study/prd.zh.md)
+- Agile plan: [English](docs/case-study/agile-plan.md) · [中文](docs/case-study/agile-plan.zh.md)
+- Research: [English](docs/case-study/research.md) · [中文](docs/case-study/research.zh.md)
+
+---
+
+## The first version, kept as it was
+
+Everything from here down describes the first version of this project, a site of hearing tests. After three rounds of fixes that never brought its insights into the product, I rebuilt it from the research up. The first version also rested on the claim that almost nobody can describe their own taste. That was too broad, because people can talk about their taste, and the current product doesn't rest on it.
+
 **A reading of a listener's recent taste, in lines they can check against the plays, argue with, and carry into a prompt** — and hearing tests that measure which of that prompt's words they can actually hear.
 
 The insight, quoted from the blueprint of record, [`docs/blueprint.md`](docs/blueprint.md) (BP-INSIGHT): **Your recent taste carries cues about what you have been feeling, and because almost nobody can describe their own taste, putting its pattern into words gives you language for how those feelings show up in what you reach for.**
@@ -7,17 +26,6 @@ The insight, quoted from the blueprint of record, [`docs/blueprint.md`](docs/blu
 The gap it fills (BP-UNMET): **Existing tools label your listening, turn your words into playlists, or turn a playlist into a song without showing you why; none gives you a readable account of your recent taste that you can check, argue with, and carry into a prompt.**
 
 **→ [Try the reading](https://vibe-check-app-sepia.vercel.app/reading)** · [The hearing tests](https://vibe-check-app-sepia.vercel.app/) (on the front door) · [The company view](https://vibe-check-app-sepia.vercel.app/company) (illustrative: why a streaming service would build it, and the test that would decide it) · [Why this exists](https://vibe-check-app-sepia.vercel.app/learn/why) · [The library](https://vibe-check-app-sepia.vercel.app/learn) · [The Lab](https://vibe-check-app-sepia.vercel.app/lab) · [Method](https://vibe-check-app-sepia.vercel.app/method) (how it was decided, including what was killed)
-
----
-
-## What I am building now
-
-The site linked above is the first version of this project, and everything below the next line describes that version. After three rounds of fixes that never brought its insights into the product, I rebuilt it from the research up. The product today starts from one song a person can't stop playing. It tells them how the song came to be, offers words for why they keep playing it, and uses the words they pick to choose what they hear next. It works in English and in Chinese. A version for RedNote, a Chinese social app, has passed that platform's review, the [website](https://the-key.playedtoomuch.workers.dev) is open with one free try of its AI but not announced yet, and no stranger's answer has come in yet. The app is called The Key, and its code is not in this repository. The write-up, in English and Chinese:
-
-- Case study: [English](docs/case-study/case-study.md) · [中文](docs/case-study/case-study.zh.md)
-- PRD: [English](docs/case-study/prd.md) · [中文](docs/case-study/prd.zh.md)
-- Agile plan: [English](docs/case-study/agile-plan.md) · [中文](docs/case-study/agile-plan.zh.md)
-- Research: [English](docs/case-study/research.md) · [中文](docs/case-study/research.zh.md)
 
 ---
 

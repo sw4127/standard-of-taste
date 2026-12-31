@@ -1,20 +1,22 @@
-# Standard of Taste: a case study in what a product does with an answer
+# Standard of Taste: a case study in putting taste into words
 
 *Siqi (Bob) Wang · product owner and builder · December 31, 2026 · [中文](case-study.zh.md) · [PRD](prd.md) · [agile plan](agile-plan.md) · [earlier research](research.md)*
 
 *Status: a working product in English and Chinese. A version for RedNote, a Chinese social app, has passed that platform's review, and the [website](https://the-key.playedtoomuch.workers.dev) is open, with one free try of its AI. It has not been announced, and no stranger's answer has come in yet.*
 
-## I. Thirteen songs, told twice
+## I. What an algorithm knows and doesn't say
 
-I had the product tested on thirteen songs, each entered twice with a different reason for loving it. All thirteen times, the app recommended the same next song for both reasons. It had asked people why they love a song, saved what they said, shown it back to them, and then ignored it.
+A recommendation system knows a listener by position. It looks at which songs sit near the ones they play and which other people play the same things, and it picks the next song from whatever is closest. In its simplest form the method is called k-nearest neighbors, or KNN. That is enough to choose a song, and it gives the person nothing to read, nothing to argue with and nothing they can use anywhere else.
 
-Standard of Taste starts from one song a person can't stop playing. It tells them how that song came to be, offers words for why they keep playing it, and uses the words they pick to choose what they hear next. After three songs it offers one sentence about what those songs share, which they can take, change or refuse. The app itself is called The Key, after the key at the bottom of the wine cask in David Hume's essay on taste.
+Standard of Taste shows people their taste in natural language instead. It starts from one song a person can't stop playing. It tells them how that song came to be, offers reasons why they keep playing it, and uses the reason they pick to choose what they hear next. After three songs, it puts what those songs share into one sentence, which they can take, change or refuse. At the end, they make a song of their own. By then their reason, their taste and their story all exist as words, and a new song can be written from words. The app itself is called The Key, after the key at the bottom of the wine cask in David Hume's essay on taste.
 
-![Four screens of the app: the story of one song, the question below it, the next song that follows from an answer, and the sentence offered after three songs](img/app-2026-12-30.png)
+![Five screens of the app: the story of one song, the question below it, the next song that follows from an answer, the passport with one sentence about three songs, and the lyric of a new song written from what the listener said](img/app-2026-12-31.png)
 
-*One visitor's path, with the AI switched off: a story, the question under it, the next song, and the sentence after three songs.*
+*A made-up listener's path: a song's story, the question under it, the next song, their taste in one sentence, and a song written from what they said about "Fast Car". The dotted lines hold a picture the AI added. The first four screens work with the AI switched off.*
 
-My working claim is that people keep telling a product about themselves only while telling it changes what they get. Every screen in that test worked, every story on it named its sources, and the trade at the center was still empty. Finding that out changed the product: today, for all thirteen songs, two different reasons lead to two different next songs. In Section II, I describe how the work was set up so that a test could overrule me. In Section III, I walk through the decisions those tests forced. In Section IV, I say what is proven and what is not, and in Section V, I turn to the test that comes next.
+My working claim is that people keep telling a product about themselves only while telling it changes what they get. I learned how easily a product can miss this when I had it tested on thirteen songs, each entered twice with a different reason for loving it. All thirteen times, the app recommended the same next song for both reasons. It had asked people why they love a song, saved what they said, shown it back to them, and then ignored it. Today, for all thirteen songs, two different reasons lead to two different next songs.
+
+In Section II, I describe how the work was set up so that a test could overrule me. In Section III, I walk through the decisions those tests forced. In Section IV, I say what is proven and what is not, and in Section V, I turn to the test that comes next.
 
 ## II. How the work was set up
 
@@ -48,17 +50,25 @@ That moved the risk to songs we don't have. I had the library compared with the 
 
 A song's history is no answer to someone who plays the song for the mood they are in, and at first the app had nothing else to offer them. The first fix put a question about mood at the top of the page. When I opened that version, it felt wrong: the page wanted something from me before it had given me anything. The story went back to the top, and the question now stands below it, where a person can pick one of two reasons, tap a moment, such as when they miss someone or want quiet, or write their own words.
 
-I then had every question in the app traced to whatever used its answer. There were 22. Four led nowhere, so I cut them. Several more stopped too early: a person could describe their taste in their own words, and the sentence about their taste never read it. Those answers now have a use, and the thirteen songs from the opening pass in both languages.
+I then had every question in the app traced to whatever used its answer. There were 22. Four led nowhere, so I cut them. Several more stopped too early: a person could describe their taste in their own words, and the sentence about their taste never read it. Those answers now have a use, and the thirteen songs from Section I pass in both languages.
 
 ### Part E. A sentence that can be refused
 
-Almost nobody in the ten listener interviews behind this project (from an earlier team project at Columbia Business School) could describe their own taste in words. Thus the product offers words and lets the person argue with them. With the AI on, a model writes the sentence. With it off, the app puts one together from phrases written ahead, as it did here for a listener who had named "Yellow", "Creep" and "Fast Car":
+People can talk about their taste. What they seldom see is the version of it that chooses their music, because that version is a position among songs and was never written as a sentence. The product therefore writes the sentence and lets the person argue with it. (Ten listener interviews from an earlier team project at Columbia Business School fed this idea. They are too few to show how common the wish is.) With the AI on, a model writes the sentence. With it off, the app puts one together from phrases written ahead, as it did here for a listener who had named "Yellow", "Creep" and "Fast Car":
 
 > I like slow songs that start as a whisper and end up loud enough for the neighbours, the kind where somebody's in love and has told the song but not the person.
 
-A sentence like that could be charming and fit anyone. So each version was tested on the songs of 40 real listeners from public data, always against a sentence written for somebody else. An AI reader that saw only the sentence ranked its owner's other favorites above other songs 77 times in 100, against 56 for a stranger's sentence, where 50 is a coin toss. A version written only to be liked lost most of that lead, and I did not keep it. The phrases used without the AI reached only 58, just under the mark of 60 set for them, which is one reason the website opened with its AI on. An ordinary chatbot's sentence fits its owner about as well as ours (75). What a chatbot doesn't give is the rest of the trade: the songs that prove the sentence, a word to change, and a next song that changes with it.
+A sentence like that could be charming and fit anyone. So each version was tested on the songs of 40 real listeners from public data, always against a sentence written for somebody else. An AI reader that saw only the sentence ranked its owner's other favorites above other songs 77 times in 100, against 56 for a stranger's sentence, where 50 is a coin toss. A version written only to be liked lost most of that lead, and I did not keep it. The phrases used without the AI reached only 58, just under the mark of 60 set for them, which is one reason the website opened with its AI on. An ordinary chatbot's sentence fits its owner about as well as ours (75). What a chatbot doesn't give is the rest of the trade: the songs that prove the sentence, a word to change, a next song that changes with it, and a song of the person's own at the end.
 
-### Part F. What was not built
+### Part F. The path ends in a song
+
+For a while I treated the next song as the end of the path. It is closer to the middle. Once a person's reason, their taste and their story are written in plain language, those words can do something a position among songs can't, which is to become a new song.
+
+The first version of this step failed. I tapped my way through it, and the lyric that came back repeated one line nine times and wasn't worth keeping. The code showed the same fault as the thirteen songs: the app had saved the reason I picked and the moment I play the song, and neither reached the request that wrote the lyric. Today that request reads what the person has said about the song. When their words are thin, they get a four-line sketch and one more question first. They can change any line of the finished lyric, the lines that hold a picture the AI added are marked, and the page shows what each thing they said became.
+
+The sentence about their taste gives the new song its sound description. The app stops at the lyric and that description, which the person takes to a music tool of their choice, because better music generators already exist. In a check on four made-up people, two AI judges who weren't told which model had written which lyric kept the stronger model's version all eight times, so that model writes them.
+
+### Part G. What was not built
 
 A study I asked the AI agents for produced an elegant idea: hold several rival explanations of a person's taste, and pick each next song to tell them apart. Tested on the recorded likes and dislikes of 2,000 listeners, songs chosen this way barely beat songs chosen at random. It missed the mark set for it, and it was never built. For the same reason, the app doesn't claim to learn a person's taste from their reactions.
 
@@ -69,12 +79,13 @@ A study I asked the AI agents for produced an elegant idea: hold several rival e
 | Different reasons lead to different next songs | 13 songs, both languages, all 13 | Whether the songs are good. AI agents chose them, and no listener has judged them |
 | The sentence belongs to its owner | Real songs of 40 listeners, 77 against 56 in 100 when a model writes it, 58 when it doesn't | Whether a person feels it is theirs. The reader was an AI model |
 | The sentence against an ordinary chatbot's | The same listeners, 80 comparisons: better written 49 times, more interesting 31 | It missed the mark of 48 for interest, and it is the first thing I would improve |
+| A lyric from what a person said is worth reading | Four made-up people, two AI judges: the stronger model's lyric kept 8 of 8 times over a cheaper model's | Whether a real person keeps their song, or how it sounds once a music tool has made it |
 | The library covers what people play | 929 listening histories, most of them English and from 2005 to 2009 | Today's listeners, and listeners in China |
 | The app holds together when used out of order | Agents tapping early, twice, fast and after long pauses. The last round found 13 faults of order and timing, since fixed | A real phone in a real hand |
 
 The listening data came from public research sets (Last.fm and Yandex Music). It was used only for testing, and none of it is in the product.
 
-A few friends have tried earlier builds, and the product now goes to people who don't know me. One might ask: "Why not show strangers something smaller, and sooner?" A smaller version was built for RedNote, and I turned it down. Whether our words fit a person can only be judged by somebody who has read the story, picked a reason and heard what came next, so cutting those parts would have cut the test itself. What could be made smaller was the question, and I made it one belief, one path and one count.
+A few friends have tried earlier builds, and the product now goes to people who don't know me. One might ask: "Why not show strangers something smaller, and sooner?" A smaller version was built for RedNote, and I turned it down. Whether our words fit a person can only be judged by somebody who has read the story, picked a reason and seen what followed from it, so cutting those parts would have cut the test itself. What could be made smaller was the question, and I made it one belief, one path and one count.
 
 ## V. The next test
 
@@ -82,6 +93,6 @@ The first strangers will come from RedNote and from the website, and their answe
 
 If 15 or more say it fits, the direction holds. Were our reasons no better than a coin toss, that would happen by luck about 2 times in 100. If 10 or fewer do, the reasons lose their place under the story, and the product leads with mood and a list of similar songs. Between 11 and 14, there is one more round of 20 and no third. These marks were fixed on December 29, before any answer came in.
 
-Much depends on that one answer, because everything else already reads it. The same words choose the next song, fill the passport, go on a card for a friend, and give a person's own song its sound, and that last step is part of what people will be asked to pay for. If strangers take the words as theirs, the rest of the product is waiting for them.
+Much depends on that one answer, because everything else already reads it. The same words choose the next song, fill the passport, go on a card for a friend, and end up in the person's own song. That last step costs the most to run, so it is what people will be asked to pay for: on the website, the free try goes as far as the first four lines, and a whole song belongs to the plans that aren't on sale yet. If strangers take the words as theirs, the song at the end is the next thing to test.
 
 Everything up to here was judged by me, by friends or by a machine. The next answer has to come from somebody I have never met.

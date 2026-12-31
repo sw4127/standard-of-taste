@@ -22,4 +22,4 @@ I tried every early version on my own listening record, and one finding outlived
 
 ## III. Gaps, said plainly
 
-Nobody in this research said they want words for their taste; the inability is supported, the wish is not. No person who makes music with AI was heard in their own words. Most of the evidence in Section II is my own reaction, so it decides whether the product is good enough for me and is no evidence that the insights hold for anyone else. Reddit could not be read from my tools, so public posts came mostly from Spotify's own forum.
+Nobody in this research said they want their taste put into words. That wish is an assumption, and the product exists to test it. No person who makes music with AI was heard in their own words. Most of the evidence in Section II is my own reaction, so it decides whether the product is good enough for me and is no evidence that the insights hold for anyone else. Reddit could not be read from my tools, so public posts came mostly from Spotify's own forum.
