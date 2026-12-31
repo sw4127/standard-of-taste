@@ -6,7 +6,7 @@ Standard of Taste (in the app: The Key) starts from one song a person can't stop
 
 ## Where the work stands
 
-The product is built and is being released. A version for RedNote, a Chinese social app, passed that platform's review by December 31. The website is being prepared to open with its AI on. No stranger's answer has come in yet, so in this plan "built" means tested by scripts and walked through by AI agents, and never means validated.
+The product is built and is being released. A version for RedNote, a Chinese social app, passed that platform's review by December 31. The [website](https://the-key.playedtoomuch.workers.dev) has been open since December 31 with one free try of its AI, and it has not been announced. No stranger's answer has come in yet, so in this plan "built" means tested by scripts and walked through by AI agents, and never means validated.
 
 ## What changed since December 14, and why
 
@@ -72,7 +72,7 @@ A test's pass mark is written before its result. When a result misses its mark, 
 
 ### Epic 4. Nothing gets lost, and we can learn
 
-*Before the website opens, because the first strangers come once.*
+*Done before the website opened, because the first strangers come once.*
 
 | Story | Done when | State |
 |---|---|---|
@@ -99,7 +99,7 @@ A test's pass mark is written before its result. When a result misses its mark, 
 | Story | Done when | State |
 |---|---|---|
 | 6.1 As a RedNote user, I want the whole product, so that I don't get a cut-down copy | Every feature is present, or the platform's rule against it is written down | Passed the platform's review |
-| 6.2 As a stranger with a link, I want the whole product with its AI, so that I judge the real thing | The AI answers on the public address, checked on a real phone | In progress |
+| 6.2 As a stranger with a link, I want the whole product with its AI, so that I judge the real thing | The AI answers on the public address, checked on a real phone | Open since December 31, with one free try. The check on a real phone is still to do |
 | 6.3 As the maker, I want to know whether our reasons fit strangers, so that I build on something true | 20 answers are read against marks fixed beforehand | Waiting for strangers |
 | 6.4 As someone who never studied music, I want to win at something by ear, so that I feel I have a good one | A first-time player finishes the first round alone, and everything it teaches is true | Built, not yet in a released version |
 | 6.5 As someone with a song on repeat, I want a video worth watching for itself, so that I look for the product behind it | It is public, and its link opens the site | Not started. It waits for what strangers say |

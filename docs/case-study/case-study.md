@@ -2,7 +2,7 @@
 
 *Siqi (Bob) Wang · product owner and builder · December 31, 2026 · [中文](case-study.zh.md) · [PRD](prd.md) · [agile plan](agile-plan.md) · [earlier research](research.md)*
 
-*Status: a working product in English and Chinese. A version for RedNote, a Chinese social app, has passed that platform's review, and the website is being prepared to open. No stranger's answer has come in yet.*
+*Status: a working product in English and Chinese. A version for RedNote, a Chinese social app, has passed that platform's review, and the [website](https://the-key.playedtoomuch.workers.dev) is open, with one free try of its AI. It has not been announced, and no stranger's answer has come in yet.*
 
 ## I. Thirteen songs, told twice
 
@@ -56,7 +56,7 @@ Almost nobody in the ten listener interviews behind this project (from an earlie
 
 > I like slow songs that start as a whisper and end up loud enough for the neighbours, the kind where somebody's in love and has told the song but not the person.
 
-A sentence like that could be charming and fit anyone. So each version was tested on the songs of 40 real listeners from public data, always against a sentence written for somebody else. An AI reader that saw only the sentence ranked its owner's other favorites above other songs 77 times in 100, against 56 for a stranger's sentence, where 50 is a coin toss. A version written only to be liked lost most of that lead, and I did not keep it. The phrases used without the AI reached only 58, just under the mark of 60 set for them, which is one reason the website will open with its AI on. An ordinary chatbot's sentence fits its owner about as well as ours (75). What a chatbot doesn't give is the rest of the trade: the songs that prove the sentence, a word to change, and a next song that changes with it.
+A sentence like that could be charming and fit anyone. So each version was tested on the songs of 40 real listeners from public data, always against a sentence written for somebody else. An AI reader that saw only the sentence ranked its owner's other favorites above other songs 77 times in 100, against 56 for a stranger's sentence, where 50 is a coin toss. A version written only to be liked lost most of that lead, and I did not keep it. The phrases used without the AI reached only 58, just under the mark of 60 set for them, which is one reason the website opened with its AI on. An ordinary chatbot's sentence fits its owner about as well as ours (75). What a chatbot doesn't give is the rest of the trade: the songs that prove the sentence, a word to change, and a next song that changes with it.
 
 ### Part F. What was not built
 

@@ -47,7 +47,7 @@ If the truth were a coin toss, 15 of 20 would come up by luck about 2 times in 1
 | My year | A look at a year of listening, from a Spotify file that stays on the device | Built |
 | A line for the next listener | A person may leave their reason for the next listener of that song. A human reads each line first | Built, switched off |
 | Hearing a song without leaving | A video player inside the page | Planned |
-| Paid plans | After one free try: $4 a month, or $9 once for three months | Built, not on sale |
+| Paid plans | After one free try: $4 a month, or $9 once for three months | Built, prices published, not on sale yet |
 
 ## 5. Requirements
 
@@ -77,7 +77,7 @@ The sentence is about the songs and never about the person. It names no mental s
 | Offer the sentence and the words to change it | Decide that the sentence is right |
 | Draft lyrics from what the person said | Go on with songs when someone's words suggest they may be in danger. The app stops and shows free helplines |
 
-The stories, the reasons, the next songs, the sentence and the passport all work without a model, in a plainer form. The talk, the story told back and the lyrics do not. The website will open only once the model works there, because without it a visitor would meet the lesser half of the product.
+The stories, the reasons, the next songs, the sentence and the passport all work without a model, in a plainer form. The talk, the story told back and the lyrics do not. The [website](https://the-key.playedtoomuch.workers.dev) therefore opened only on December 31, once the model worked there, because without it a visitor would meet the lesser half of the product. It has not been announced yet.
 
 ### 5.5 What is saved, and what reads it
 
