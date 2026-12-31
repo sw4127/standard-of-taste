@@ -1,10 +1,10 @@
 # PRD: Standard of Taste
 
-*Siqi (Bob) Wang · product owner · updated December 30, 2026 · [中文](prd.zh.md) · [case study](case-study.md) · [agile plan](agile-plan.md) · [earlier research](research.md)*
+*Siqi (Bob) Wang · product owner · updated December 31, 2026 · [中文](prd.zh.md) · [case study](case-study.md) · [agile plan](agile-plan.md) · [earlier research](research.md)*
 
 Standard of Taste (in the app: The Key) starts from one song a person can't stop playing. It tells them how the song came to be, offers words for why they keep playing it, and lets those words choose what they hear next.
 
-This version replaces the one of December 14, which began with a listening record. In this document, "built" means that the feature is in the current app and has passed automated tests and walkthroughs by AI agents. It never means that a stranger has used it, because none has yet.
+This version replaces the one of December 14, which began with a listening record. In this document, "built" means that the feature is in the current app and has passed automated tests and walkthroughs by AI agents. It never means that strangers have confirmed it, because none of their answers has come in yet.
 
 ## 1. Problem
 
@@ -47,7 +47,7 @@ If the truth were a coin toss, 15 of 20 would come up by luck about 2 times in 1
 | My year | A look at a year of listening, from a Spotify file that stays on the device | Built |
 | A line for the next listener | A person may leave their reason for the next listener of that song. A human reads each line first | Built, switched off |
 | Hearing a song without leaving | A video player inside the page | Planned |
-| Paid songs | Three written songs for $3, after one free try | Built, not on sale |
+| Paid plans | After one free try: $4 a month, or $9 once for three months | Built, not on sale |
 
 ## 5. Requirements
 
@@ -109,7 +109,11 @@ Every line exists in English and in Chinese, and each is written for its own rea
 
 ## 6. Business model
 
-A visitor gets one free try of the AI. After that, $3 buys three written songs, each with its talk, its story and one rewrite. I chose a finished thing over a chat subscription, because people can talk to a chatbot elsewhere for nothing. By my estimate, a pack costs about $1.00 in model use and a little over 50 cents in payment fees, which leaves about $1.45. That has to carry the free tries, and it does so at roughly 5 buyers per 1,000 visitors. Free use pauses at a daily spending limit.
+A visitor gets one free try of the AI. After that, there are two plans. The main one costs $4 a month and renews, with four written songs and 100 AI answers. The other costs $9 once for three months, with 12 songs and 250 answers, and ends by itself.
+
+Until December 31 the plan was a pack of three songs for $3. I replaced it for two reasons. People dislike watching a meter run, and a pack turns every song into a tick on that meter. And few people will commit much money to something they have just met, so the month comes first and the longer plan stands beside it. A subscription is easy to make unfair, so the limits are stated before anyone pays, and the price stays close to cost.
+
+By my estimate, a $4 payment from someone who writes two songs loses about 60 cents to payment fees, 90 cents to the model, and 40 cents to refunds and payouts. The $2.10 or so that is left pays for other people's free tries. If buyers stay two months on average, about 2 buyers per 1,000 visitors would cover them. Someone who uses the whole plan leaves much less. Each payment has a ceiling on what its AI may cost, and all AI use pauses at a daily limit.
 
 The stories, the reasons, the next songs, the sentence and the passport stay free, since they are the reason to come back. Nothing is on sale yet, and none of these estimates has met a customer.
 
@@ -127,7 +131,7 @@ Finished audio is out: better music generators exist, so the product hands over 
 
 *Will a story state something false?* The two-agent check lowers that risk and doesn't remove it. Three lines were corrected in the last week of December, when a claim turned out to rest on a source nobody had read or to say more than its source did.
 
-*Could a platform refuse the app?* Yes. The website depends on no platform's review, which is one reason it opens at the same time.
+*Could a platform refuse the app?* Yes. RedNote's review passed the first version by December 31, and it could still refuse a later one. The website depends on no platform's review, so a refusal can't stop the product.
 
 ## 9. Open questions
 

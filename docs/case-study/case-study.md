@@ -1,8 +1,8 @@
 # Standard of Taste: a case study in what a product does with an answer
 
-*Siqi (Bob) Wang · product owner and builder · December 30, 2026 · [中文](case-study.zh.md) · [PRD](prd.md) · [agile plan](agile-plan.md) · [earlier research](research.md)*
+*Siqi (Bob) Wang · product owner and builder · December 31, 2026 · [中文](case-study.zh.md) · [PRD](prd.md) · [agile plan](agile-plan.md) · [earlier research](research.md)*
 
-*Status: a working product in English and Chinese. A version for RedNote, a Chinese social app, is in that platform's review, and the website is being prepared to open. No stranger has used it yet.*
+*Status: a working product in English and Chinese. A version for RedNote, a Chinese social app, has passed that platform's review, and the website is being prepared to open. No stranger's answer has come in yet.*
 
 ## I. Thirteen songs, told twice
 
@@ -82,6 +82,6 @@ The first strangers will come from RedNote and from the website, and their answe
 
 If 15 or more say it fits, the direction holds. Were our reasons no better than a coin toss, that would happen by luck about 2 times in 100. If 10 or fewer do, the reasons lose their place under the story, and the product leads with mood and a list of similar songs. Between 11 and 14, there is one more round of 20 and no third. These marks were fixed on December 29, before any answer came in.
 
-Much depends on that one answer, because everything else already reads it. The same words choose the next song, fill the passport, go on a card for a friend, and give a person's own song its sound, and that last step is what people will be asked to pay for. If strangers take the words as theirs, the rest of the product is waiting for them.
+Much depends on that one answer, because everything else already reads it. The same words choose the next song, fill the passport, go on a card for a friend, and give a person's own song its sound, and that last step is part of what people will be asked to pay for. If strangers take the words as theirs, the rest of the product is waiting for them.
 
 Everything up to here was judged by me, by friends or by a machine. The next answer has to come from somebody I have never met.

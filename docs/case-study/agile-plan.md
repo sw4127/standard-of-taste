@@ -1,12 +1,12 @@
 # Agile plan: Standard of Taste
 
-*Siqi (Bob) Wang · product owner · updated December 30, 2026 · [中文](agile-plan.zh.md) · [case study](case-study.md) · [PRD](prd.md)*
+*Siqi (Bob) Wang · product owner · updated December 31, 2026 · [中文](agile-plan.zh.md) · [case study](case-study.md) · [PRD](prd.md)*
 
 Standard of Taste (in the app: The Key) starts from one song a person can't stop playing, offers words for why, and lets those words choose what they hear next.
 
 ## Where the work stands
 
-The product is built and is being released. A version for RedNote, a Chinese social app, is in that platform's review. The website is being prepared to open with its AI on. No stranger has used either of them yet, so in this plan "built" means tested by scripts and walked through by AI agents, and never means validated.
+The product is built and is being released. A version for RedNote, a Chinese social app, passed that platform's review by December 31. The website is being prepared to open with its AI on. No stranger's answer has come in yet, so in this plan "built" means tested by scripts and walked through by AI agents, and never means validated.
 
 ## What changed since December 14, and why
 
@@ -90,7 +90,7 @@ A test's pass mark is written before its result. When a result misses its mark, 
 | 5.1 As someone with a memory tied to a song, I want my own story told back, so that I can keep it | A few questions, then a short story made only from what I said, which I can correct | Built. Needs the AI |
 | 5.2 As someone with no words for sound, I want the sound filled in from my sentence, so that I'm never asked for what I can't say | The song step never opens with an empty question about sound | Built |
 | 5.3 As someone who wants the next song now, I want to hear it here, so that I don't lose my place | A player opens inside the page | Not built |
-| 5.4 As someone who liked the free try, I want three songs for $3, so that I can finish mine | One real purchase and one refund both work | Built, tested against a stand-in. Not on sale |
+| 5.4 As someone who liked the free try, I want a monthly plan I can leave, so that I can go on without watching a meter | One real purchase, renewal, cancellation and refund all work | Built, tested against a stand-in. Not on sale. It replaced a pack of three songs on December 31 |
 
 ### Epic 6. Going out
 
@@ -98,7 +98,7 @@ A test's pass mark is written before its result. When a result misses its mark, 
 
 | Story | Done when | State |
 |---|---|---|
-| 6.1 As a RedNote user, I want the whole product, so that I don't get a cut-down copy | Every feature is present, or the platform's rule against it is written down | In the platform's review |
+| 6.1 As a RedNote user, I want the whole product, so that I don't get a cut-down copy | Every feature is present, or the platform's rule against it is written down | Passed the platform's review |
 | 6.2 As a stranger with a link, I want the whole product with its AI, so that I judge the real thing | The AI answers on the public address, checked on a real phone | In progress |
 | 6.3 As the maker, I want to know whether our reasons fit strangers, so that I build on something true | 20 answers are read against marks fixed beforehand | Waiting for strangers |
 | 6.4 As someone who never studied music, I want to win at something by ear, so that I feel I have a good one | A first-time player finishes the first round alone, and everything it teaches is true | Built, not yet in a released version |
